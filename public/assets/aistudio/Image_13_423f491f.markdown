@@ -1,0 +1,250 @@
+---
+name: Veloce Retail Utility
+colors:
+  surface: '#FFFFFF'
+  surface-dim: '#ccdcef'
+  surface-bright: '#f7f9ff'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#edf4ff'
+  surface-container: '#e3efff'
+  surface-container-high: '#daeafd'
+  surface-container-highest: '#d4e4f7'
+  on-surface: '#0d1d2a'
+  on-surface-variant: '#43474d'
+  inverse-surface: '#233240'
+  inverse-on-surface: '#e8f2ff'
+  outline: '#74777e'
+  outline-variant: '#c3c6ce'
+  surface-tint: '#466080'
+  primary: '#001d37'
+  on-primary: '#ffffff'
+  primary-container: '#16324f'
+  on-primary-container: '#809abd'
+  inverse-primary: '#aec9ed'
+  secondary: '#346286'
+  on-secondary: '#ffffff'
+  secondary-container: '#aad6ff'
+  on-secondary-container: '#2f5e81'
+  tertiary: '#2c1700'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#492900'
+  on-tertiary-container: '#da8400'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#d2e4ff'
+  primary-fixed-dim: '#aec9ed'
+  on-primary-fixed: '#001d37'
+  on-primary-fixed-variant: '#2e4867'
+  secondary-fixed: '#cce5ff'
+  secondary-fixed-dim: '#9fcbf4'
+  on-secondary-fixed: '#001d31'
+  on-secondary-fixed-variant: '#184a6d'
+  tertiary-fixed: '#ffdcbc'
+  tertiary-fixed-dim: '#ffb86c'
+  on-tertiary-fixed: '#2c1700'
+  on-tertiary-fixed-variant: '#683d00'
+  background: '#F5F7FA'
+  on-background: '#0d1d2a'
+  surface-variant: '#d4e4f7'
+  cta-text: '#17212B'
+  border: '#AAB7C4'
+  body-text: '#17212B'
+  success-bg: '#DDF3E6'
+  success-text: '#12623A'
+  warning-bg: '#FFF1D6'
+  warning-text: '#714400'
+  danger-bg: '#FDE8E7'
+  danger-text: '#9E1B16'
+typography:
+  display-kpi:
+    fontFamily: Inter
+    fontSize: 32px
+    fontWeight: '700'
+    lineHeight: 38px
+  headline-h1:
+    fontFamily: Inter
+    fontSize: 28px
+    fontWeight: '700'
+    lineHeight: 35px
+  headline-h1-mobile:
+    fontFamily: Inter
+    fontSize: 24px
+    fontWeight: '700'
+    lineHeight: 30px
+  headline-h2:
+    fontFamily: Inter
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 31px
+  headline-h2-mobile:
+    fontFamily: Inter
+    fontSize: 20px
+    fontWeight: '600'
+    lineHeight: 26px
+  headline-h3:
+    fontFamily: Inter
+    fontSize: 20px
+    fontWeight: '600'
+    lineHeight: 27px
+  body-default:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 24px
+  body-emphasis:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '600'
+    lineHeight: 24px
+  label-secondary:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '500'
+    lineHeight: 20px
+  label-small:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '600'
+    lineHeight: 19px
+rounded:
+  sm: 0.25rem
+  DEFAULT: 0.5rem
+  md: 0.75rem
+  lg: 1rem
+  xl: 1.5rem
+  full: 9999px
+spacing:
+  gutter: 1rem
+  gutter-desktop: 1.5rem
+  margin: 1rem
+  margin-desktop: 1.5rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2rem
+---
+
+## Brand & Style
+
+The design system establishes a high-efficiency, tactile, and dependable visual language built specifically for bicycle spare parts retail operations (Toko Onderdil Sepeda). The operational environment demands extreme legibility under harsh shop-floor lighting, rapid touch recognition, zero ambiguity, and dependable utility during high-throughput checkout workflows. 
+
+### Brand Personality & Emotional Targets
+- **Dependable & Grounded**: Deep navy anchors structural stability and trust. The system feels like an industrial workstation rather than an ephemeral SaaS prototype.
+- **Sporty & Action-Oriented**: Energetic orange accents communicate mechanical vitality and quick progression without sacrificing readability.
+- **Strictly Utilitarian**: Eliminates all visual fluff—no decorative animations, no confetti, no glassmorphic blurs, and no ambiguous iconography. 
+
+### Target Audience & Operational Posture
+The primary users are retail cashiers, store mechanics handling parts counter sales, and inventory managers. The interface is optimized for speed, grease-smudged screen touches, fast barcode verification, and instant inventory state scanning.
+
+### Design Movement: Crisp Structural Functionalism
+A hybrid of **Modern Utilitarianism** and **Tactile Flat Design**. The design system leans entirely on solid hairline borders (`1px`), clean tonal surfaces, strict contrast metrics, robust physical targets, and tight structural bounding boxes.
+
+## Colors
+
+The color architecture is built exclusively for a **Light Mode baseline**. Dark mode is explicitly forbidden to prevent contrast issues under ambient retail lighting.
+
+### Color Rules & Critical Constraints
+- **Primary Navy (`#16324F`)**: Used for persistent shells, application navigation, structural headers, active table heads, and prominent typography. Delivers a `13.10:1` WCAG ratio against pure white.
+- **Secondary Navy (`#245477`)**: Assigned to active navigation indicators, subtle component highlights, and selected states.
+- **Tertiary / Action Orange (`#F59A23`)**: Exclusively reserved for primary path progression (e.g., `Lanjut ke Pembayaran`, final checkout triggers). 
+  - **CRITICAL CONSTRAINT**: White text (`#FFFFFF`) on `#F59A23` is strictly prohibited (fails WCAG AA at `2.20:1`). Action orange elements MUST always use `#17212B` for text and iconography (`7.39:1`).
+- **Semantic Status Triad**:
+  - **Success / Aman (`#12623A` on `#DDF3E6`)**: Healthy stock levels, completed transactions, approved voids.
+  - **Warning / Menipis (`#714400` on `#FFF1D6`)**: Low stock alerts, pending approvals.
+  - **Danger / Habis (`#9E1B16` on `#FDE8E7`)**: Out-of-stock items, destructive operations, sync errors.
+  - Every status pill or alert banner MUST pair color with an explicit semantic icon and text label; color must never be the sole differentiator.
+
+## Typography
+
+The design system standardizes on **Inter** across all UI layers. Typography is structured to maintain bulletproof legibility from arm's-length distances at POS terminals.
+
+### Hierarchy & Legibility Rules
+- **Absolute Minimums**: General body copy and product lines never drop below `16px`. Secondary captions, metadata, and helper strings are pinned strictly to `14px`. Text smaller than `14px` is banned across the entire system.
+- **Tabular Figures (`tnum`)**: All currencies (`Rp 85.000`), barcode numbers, stock counts, SKU identifiers, order timers, and column data must activate `font-variant-numeric: tabular-nums` to guarantee vertical column alignment and eliminate layout jitter during active tally updates.
+- **Weight Pairing**: Headers use bold (`700`) and semi-bold (`600`) weights to establish immediate operational orientation. Standard data fields pair regular (`400`) labels with semi-bold (`600`) values.
+
+## Layout & Spacing
+
+Layout geometry follows an absolute 4px-increment spacing rhythm anchored by strict touch ergonomical guarantees.
+
+### Ergonomics & Touch Target Enforcement
+- **Minimum Interactive Boundary**: All buttons, steppers, table row actions, and form inputs must enforce a minimum physical bounding box of `48px x 48px` (`space-12`).
+- **Cart & Catalog Dual-Pane (Landscape / Tablet POS)**: The POS screen is split into a catalog card grid on the left (responsive 2-to-4 column fluid cards) and a fixed-width (`360px – 420px`) persistent Transaction Summary Rail on the right. The checkout button remains anchored to the base of the rail at all times.
+
+### Breakpoint Matrix
+- **Mobile (`360px – 767px`)**: Single-column layout. Cart transforms into a persistent bottom sheet badge that slides up full-screen when tapped.
+- **Tablet / Counter POS (`768px – 1023px`)**: Dual-pane split view. 2-column catalog grid with a persistent 360px cart rail.
+- **Desktop / Admin (`1024px+`)**: Fixed 240px navy left-rail navigation with a 12-column content container, 24px gutters, and 24px external padding.
+
+## Elevation & Depth
+
+Visual hierarchy is primarily driven through **structural containment** and **1px solid borders** (`#AAB7C4`) rather than layered drop shadows.
+
+### Elevation Principles
+- **No Glassmorphism / No Background Blurs**: Translucent layers, backdrop blurs, and neon glows are strictly forbidden. All container panels are 100% opaque `#FFFFFF` over the `#F5F7FA` base canvas.
+- **Shadow Allocation**:
+  - **Flat UI Elements (0dp)**: Cards, data tables, catalog tiles, and sidebars utilize 0px shadow and define boundaries solely with a `1px solid #AAB7C4` border.
+  - **Transient Overlays (Floating Surface)**: Drawers, quick-select drop-downs, and modal dialogs are granted a soft ambient shadow to lift them over the workstation backdrop:
+    `box-shadow: 0 4px 16px rgba(22, 50, 79, 0.08), 0 1px 3px rgba(22, 50, 79, 0.04);`
+- **Role-Based Visual Isolation**: Sensitive financial metrics (modal cost, markup margin, supplier company name) are not simply "hidden with low opacity"—they are completely excluded from the cashier-role DOM trees to prevent leakage.
+
+## Shapes
+
+The design system enforces a calibrated roundedness level of **2 (Rounded)** to balance friendly modern clarity with sturdy industrial structure.
+
+### Corner Radius Mapping
+- **`rounded-sm` (6px)**: Applied to micro-status badges, inventory pills (`Aman`, `Menipis`, `Habis`), and small quantity tags.
+- **`rounded-md` (10px)**: The universal standard for all primary touch interaction components: POS catalog cards, text inputs, search fields, quantity counter buttons, and payment CTA buttons.
+- **`rounded-lg` (14px)**: Reserved for macro-containers: checkout payment panels, modal confirmation dialogues, slide-out transaction receipt sheets, and customer-lookup popovers.
+- **Full Pills (`rounded-full`)**: Restricted strictly to circular icon-only buttons (such as stepper decrement/increment buttons) and standalone count badges.
+
+## Components
+
+### 1. Buttons
+- **Primary CTA (`Lanjut ke Pembayaran`, `Selesai Transaksi`)**:
+  - Background: `#F59A23`
+  - Text & Icon: `#17212B` (Bold, 16px)
+  - Height: Minimum 48px
+  - Radius: 10px
+  - States: Hover (`#E28A18`), Active (`#CF7B0F`), Disabled (`#E2E7EC` bg with `#526171` text).
+- **Secondary Action Button**:
+  - Background: `#FFFFFF`
+  - Border: `1px solid #AAB7C4`
+  - Text: `#16324F` (Semi-bold, 16px)
+  - Hover: Background `#F5F7FA`, Border `#245477`
+- **Destructive Button (`Batalkan Transaksi`, `Void Item`)**:
+  - Background: `#FDE8E7`
+  - Text: `#9E1B16`
+  - Border: `1px solid #9E1B16`
+
+### 2. Status Chips & Badges
+- Height: 28px – 32px with `radius-sm` (6px).
+- Internal layout: Left-aligned 16px icon followed by a 14px semi-bold text label.
+- Variants:
+  - `Aman`: `#DDF3E6` background, `#12623A` text/icon.
+  - `Menipis`: `#FFF1D6` background, `#714400` text/icon.
+  - `Habis`: `#FDE8E7` background, `#9E1B16` text/icon.
+
+### 3. Inputs & Search Fields
+- Height: 48px minimum.
+- Background: `#FFFFFF`.
+- Border: `1px solid #AAB7C4`. Radius: `10px`.
+- Typography: 16px `#17212B` with `#526171` placeholder text.
+- Focus State: `2px solid #245477` with zero offset.
+- Always include clear hit targets for clearing search queries or activating barcode scanner inputs.
+
+### 4. POS Product Catalog Cards
+- Background: `#FFFFFF`, Border: `1px solid #AAB7C4`, Radius: `10px`.
+- Layout: Top product thumbnail (centered on `#FFFFFF` with consistent framing), SKU label (14px `#526171`), Product Name (16px `#17212B` semi-bold), Retail Price (16px bold `#16324F` tabular numbers), Stock Pill badge.
+- Interactive Feedback: Active touch scale down to `0.98` with an instantaneous border color shift to `#245477`.
+
+### 5. Data Tables (Inventory & Receipts)
+- Headers: Background `#16324F`, Text `#FFFFFF`, 14px bold, uppercase.
+- Row Styling: Minimum height 52px, alternating or white rows with `1px solid #AAB7C4` bottom hairline dividers.
+- Tabular figures enforced on stock counts, barcode IDs, and price columns.
+
+### 6. Steppers & Quantity Adjusters
+- Composed of 48px square or circular decrement/increment buttons flanking a 48px width tabular numerical display (`16px bold`).

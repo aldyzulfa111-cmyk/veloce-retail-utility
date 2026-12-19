@@ -1,0 +1,6 @@
+{
+  "name": "Veloce Retail Utility",
+  "description": "Sistem kasir POS dan manajemen inventaris toko onderdil sepeda dengan kontrol stok real-time dan isolasi peran.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

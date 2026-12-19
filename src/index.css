@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --vru-canvas: #F5F7FA;
+    --vru-surface: #FFFFFF;
+    --vru-navy: #16324F;
+    --vru-navy-deep: #001D37;
+    --vru-navy-secondary: #245477;
+    --vru-orange: #F59A23;
+    --vru-orange-hover: #E28A18;
+    --vru-orange-active: #CF7B0F;
+    --vru-ink: #17212B;
+    --vru-muted: #526171;
+    --vru-border: #AAB7C4;
+    --vru-success-bg: #DDF3E6;
+    --vru-success-ink: #12623A;
+    --vru-warning-bg: #FFF1D6;
+    --vru-warning-ink: #714400;
+    --vru-danger-bg: #FDE8E7;
+    --vru-danger-ink: #9E1B16;
+  }
+
+  html,
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F5F7FA;
+    color: #17212B;
+    font-size: 16px;
+    line-height: 24px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Enforce crisp focus rings without layout offset */
+  *:focus-visible {
+    outline: 2px solid #245477;
+    outline-offset: 0px;
+  }
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.floating-surface {
+  box-shadow: 0 4px 16px rgba(22, 50, 79, 0.08), 0 1px 3px rgba(22, 50, 79, 0.04);
+}
+
+/* Clean print formatting for thermal/A5 receipts */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-receipt,
+  #printable-receipt * {
+    visibility: visible;
+  }
+  #printable-receipt {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 16px;
+    background: #FFFFFF !important;
+    color: #17212B !important;
+  }
+}
